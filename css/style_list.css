@@ -1,0 +1,68 @@
+/*筛选*/
+.items-list{ padding:15px; background:#f5f5f5;}
+.item-title{ font-size:1.000em; font-weight:bold; line-height:34px; display:inline-block; color:#333333; margin-right:15px; vertical-align:top;}
+.elems-l-t,.elems-l-m,.sub-items{ line-height:34px;}
+.borbm{ border-bottom:1px #e5e5e5 solid;}
+.items a,.item-t{ margin-right:32px; display:inline-block; text-align:left; cursor:pointer;}
+.items span .selected-item{ color:#7bc91e;margin-right:32px;}
+.sub-letter-item{ margin-right:3px; color:#7bc91e;}
+.item-t.on{ color:#7bc91e;}
+
+.elems-l{ width:1113px;}
+.iconsj{ background-position:0 -35px; width:12px; height:5px; display:inline-block; vertical-align:middle; margin-left:5px;}
+.on .iconsj{ background-position:0 -25px;}
+
+.pricecond{ display:inline-block;}
+.pricecond .txtinput{ width:50px; -webkit-border-radius:2px; -moz-border-radius:2px; -o-border-radius:2px; border-radius:2px; border:1px #999999 solid; text-align:center;}
+
+.smit{ width:40px; height:24px; text-align:center;}
+
+/*列表样式*/
+.icon_user,.btnss,.iconsj,.icon_path,.icon_home,.icon_date,.icon_num,.icon_yh,.icon_cnfw,.icon_tjly{ background-image:url(../images/jason_icon.png); background-repeat:no-repeat;}
+/*----大tit--------*/
+.relatedbox .tit{ height:45px; position:relative; border-bottom:1px #e5e5e5 solid;}
+.relatedbox .tit span{ display:block; float:left; height:44px; line-height:44px; border-bottom:2px #7bc91e solid; position:absolute; left:0; top:0; z-index:2; font-size:1.714em;}
+/*----小tit--------*/
+.relatedbox1 .tit{ height:40px; line-height:40px; font-size:16px; border-bottom:1px #e5e5e5 solid;}
+.relatedbox1 .tit i{ color:#7bc91e; margin:0 5px;}
+
+.sortbox{ line-height:34px;}
+.sortbox .sortitem{ margin-right:32px;}
+span.sortitem{ color:#7bc91e;}
+
+.itemslist{ border-top:1px #e5e5e5 solid;}
+.itemslistm{ padding:15px 30px 15px 15px; border-bottom:1px #e5e5e5 solid;}
+.itemslistm:hover{ background:#f5f5f5; cursor:pointer;}
+.itemspic{ height:180px;}
+.itemspic img{ -webkit-border-radius:5px; -moz-border-radius:5px; -o-border-radius:5px; border-radius:5px;}
+.itemsinfo{ height:180px; margin-left:25px;}
+.itemsinfo h1{ height:60px; line-height:60px; font-size:1.571em; font-weight:normal;}
+
+.itemsprice{ width:220px; height:180px; text-align:right;}
+.itemspath,.itemsviews,.itemstags{ height:26px; line-height:26px; overflow:hidden; margin-bottom:5px;}
+.icon_path{ background-position:0 -45px; width:16px; height:16px; display:inline-block; vertical-align:middle; margin-right:10px;}
+.icon_home{ background-position:0 -66px; width:16px; height:16px; display:inline-block; vertical-align:middle; margin-right:10px;}
+.icon_date{ background-position:0 -88px; width:16px; height:16px; display:inline-block; vertical-align:middle; margin-right:10px;}
+.icon_num{ background-position:0 -66px; height:16px; display:inline-block; vertical-align:middle; padding-left:20px; margin-top:5px;}
+.itemstags span{ display:inline-block; vertical-align:middle; background:#e5e5e5; -webkit-border-radius:2px; -moz-border-radius:2px; -o-border-radius:2px; border-radius:2px; padding:0 8px; margin-right:5px;}
+.itemsprice .price{ font-size:1.000em; margin-top:50px;}
+.itemsprice .each{ height:26px; line-height:26px;}
+.sale{ background:url(../images/jason_icon_pricebg.png) no-repeat; width:113px; height:26px; line-height:26px; text-align:center; display:inline-block; vertical-align:middle; font-size:1.000em; color:#FFF;}
+.MFMingHei{ font-size:36px; font-family:'MFMingHei'; color:#f15044;}
+.item-hover{ background:#f5f5f5; cursor:pointer;}
+
+/*切换tit样式*/
+.list_zf{ width:1200px; text-align:left;  }
+.list_zf .hd{ height:44px; line-height:44px;  border-bottom:1px solid #e5e5e5;  position:relative; }
+.list_zf .hd ul{ float:left; height:44px; position:absolute; top:-1px;}
+.list_zf .hd ul li{ float:left; text-align:left; margin-right:40px; cursor:pointer; font-size:24px; color:#999999;}
+.list_zf .hd ul li.on{ height:44px; border-bottom:2px solid #7bc91e; color:#333;}
+
+/*二级页底部-----------猜你喜欢----(悬停遮罩)------*/
+/*猜你喜欢*/
+.cnxhbox{width:1200px; overflow:hidden;}
+.cnxhbox ul{ width:1260px;}
+.cnxhbox ul li{width:288px;height:199px;float:left;position:relative;overflow:hidden;cursor:pointer; margin-right:13px; border:1px solid #e5e5e5; -webkit-border-radius: 6px; -moz-border-radius: 6px; -o-border-radius: 6px; border-radius:6px;}
+.cnxhbox .txt{width:268px;height:48px; background:#fff; position:absolute;left:0;bottom:-48px;color:#333; text-align:left; padding-left:20px;}
+.cnxhbox .txt h3{font-size:14px;font-weight:bold;color:#333;}
+.cnxhbox .txt p{font-size:12px; color:#666;}

@@ -1,0 +1,85 @@
+
+.loginmask { width: 100%; height: 100%; z-index: 8; background: #000; position: fixed; top: 0; left: 0; display: none }
+#loginalert { width: 670px; background: #fff; position: fixed; top: -600px; left: 50%; margin-left: -335px; z-index: 99; display: none; margin-top:8%;height:450px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -o-border-radius: 5px; border-radius:5px; overflow:hidden;}
+
+.loginpd{ width:670px; height:450px;}
+
+/************************************/
+i,em{ font-style:normal;}
+.loginpd{ width:670px; height:450px;}
+.loginpd .tit{ height:70px; line-height:70px; color:#fff; text-align:center; font-size:24px; background:#8dc644; }
+.loginpd .bmbox{ padding:40px 50px; height:300px;}
+.loginpd .bmbox li{ float:left; height:60px; line-height:60px; margin:20px 0;}
+.loginpd .bmbox li i{ font-size:20px; margin-right:15px; width:150px; text-align:right; display:inline-block; font-weight:bold;}
+.bdbox1_1{ width:305px; height:35px; line-height:35px; border:1px solid #e5e5e5; outline:none; padding-left:10px; color:#999999; -webkit-border-radius: 4px; -moz-border-radius: 4px; -o-border-radius: 4px; border-radius:4px;  position:relative;}	
+.bdbox2_1{ width:305px; height:35px; line-height:35px; border:1px solid #e5e5e5; outline:none; padding-left:10px; color:#999999; -webkit-border-radius: 4px; -moz-border-radius: 4px; -o-border-radius: 4px; border-radius:4px;}	
+.fsyzm{ position:absolute; top:148px; right:142px; border:none; background:#e5e5e5; display:block; width:80px; height:30px; line-height:30px; -webkit-border-radius: 4px; -moz-border-radius: 4px; -o-border-radius: 4px; border-radius:4px;}
+.hqyh{ width:550px; text-align:center; float:left; margin-top:30px;}
+.mf_but{ background:url(../images/x_button.png) no-repeat; color:#fff; width:126px; height:43px; border:none; cursor:pointer; font-size:18px; font-family:"微软雅黑"; padding-bottom:10px;}
+/***************************************/
+
+
+/************寻求帮助************/
+.loginmask1 { width: 100%; height: 100%; z-index: 8; background: #000; position: fixed; top: 0; left: 0; display: none }
+#loginalert1 { width: 670px; background: #fff; position: fixed; top: -600px; left: 50%; margin-left: -335px; z-index: 99; display: none; margin-top:8%;height:450px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -o-border-radius: 5px; border-radius:5px; overflow:hidden;}
+
+/*********专车看房*****************/
+.loginmask2 { width: 100%; height: 100%; z-index: 8; background: #000; position: fixed; top: 0; left: 0; display: none }
+#loginalert2 { width: 670px; background: #fff; position: fixed; top: -600px; left: 50%; margin-left: -335px; z-index: 99; display: none; margin-top:8%;height:450px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -o-border-radius: 5px; border-radius:5px; overflow:hidden;}
+
+
+/************关注房源*****************/
+
+.loginmask4 { width: 100%; height: 100%; z-index: 8; background: #000; position: fixed; top: 0; left: 0; display: none }
+#loginalert4 { width: 670px; background: #fff; position: fixed; top: -600px; left: 50%; margin-left: -335px; z-index: 99; display: none; margin-top:8%;height:450px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -o-border-radius: 5px; border-radius:5px; overflow:hidden;}
+
+/****************立即订阅*****************/
+.loginmask5 { width: 100%; height: 100%; z-index: 8; background: #000; position: fixed; top: 0; left: 0; display: none }
+#loginalert5 { width: 670px; background: #fff; position: fixed; top: -600px; left: 50%; margin-left: -335px; z-index: 99; display: none; margin-top:8%;height:450px; -webkit-border-radius: 5px; -moz-border-radius: 5px; -o-border-radius: 5px; border-radius:5px; overflow:hidden;}
+
+
+
+
+/***************地图找房******************/
+
+.loginpd3{ width:510px; padding:20px; background:#f0f0f0;}
+.loginpd3 .tit{ height:40px; line-height:40px; color:#333; text-align:center; font-size:18px;}
+.loginpd3 .bmbox{}
+.loginpd3 .bmbox li{ float:left; height:60px; line-height:60px; margin:20px 0;}
+.loginpd3 .bmbox li i{ font-size:20px; margin-right:15px; width:150px; text-align:right; display:inline-block; font-weight:bold;}
+
+
+.loginmask3 { width: 100%; height: 100%; z-index: 8; position: fixed; top: 0; left: 0; display: none; overflow:hidden;}
+#loginalert3 { width: 550px; background: #fff; position: fixed; top: -800px; left: 50%; margin-left: -275px; z-index: 99; display: none; margin-top:8%; -webkit-border-radius: 5px; -moz-border-radius: 5px; -o-border-radius: 5px; border-radius:5px; overflow:hidden; box-shadow: 0 0 5px 2px rgba(0,0,0,.20);}
+
+
+
+.picScroll-left{ width:510px;  overflow:hidden; position:relative; height:380px;}
+.picScroll-left .hd{ text-align:center; width:510px;}
+.picScroll-left .hd .prev,.picScroll-left .hd .next{ display:block;  width:18px; height:32px; float:right;  overflow:hidden;  cursor:pointer; background:url(../images/slider-arrow.png) no-repeat; filter:alpha(opacity=50); -moz-opacity:0.5; opacity:0.5;}
+.picScroll-left .hd .next{ background-position:0 0; position:absolute; top:45%; right:10px; z-index:1;}
+.picScroll-left .hd .prev{ background-position:-116px 0; position:absolute; top:45%; left:10px; z-index:1;}
+.picScroll-left .hd .prevStop{ background-position:-176px 0; }
+.picScroll-left .hd .nextStop{ background-position:-60px 0; }
+.picScroll-left .hd ul{overflow:hidden;  zoom:1; position:absolute; bottom:10px; left:40%;}
+.picScroll-left .hd ul li{ float:left;  width:12px; height:4px; overflow:hidden; margin-right:5px; text-indent:-999px; cursor:pointer; background:#fff;  -webkit-border-radius: 3px; -moz-border-radius: 3px; -o-border-radius: 3px; border-radius:3px;}
+.picScroll-left .hd ul li.on{ background:#7bc91e; }
+.picScroll-left .bd{ z-index:99999;}
+.picScroll-left .bd ul{ overflow:hidden; zoom:1; }
+.picScroll-left .bd ul li{ float:left; _display:inline; overflow:hidden; text-align:center; width:510px; height:340px;}
+.picScroll-left .bd ul li .pic{ text-align:center; }
+.picScroll-left .bd ul li .pic img{ width:510px; height:340px; display:block;}
+
+
+.picScroll_bottom{ line-height:20px; overflow:hidden;}
+.con_left, .con_right{ width:205px;}
+.picScroll_bottom i.green{ font-size:18px; color:#7bc91e;}
+
+
+
+.btn-slide1{ width: 16px; height: 17px; display: block; position:absolute; top:20px; right:20px;}
+.btn-slide{ background:url(../images/close.png) no-repeat ;  width: 16px; height: 17px;  display: block; } 
+
+
+
+
